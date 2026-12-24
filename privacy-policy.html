@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Garretvault — Privacy Policy</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 32px 20px;
+      background: #14171c;
+      color: #f4f2ee;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #1b2028;
+      border: 1px solid #2c3442;
+      border-radius: 16px;
+      padding: 28px 26px;
+    }
+    h1 { color: #e6a15c; margin-top: 0; font-size: 28px; }
+    h2 { color: #f4f2ee; font-size: 18px; margin-top: 26px; border-bottom: 1px solid #2c3442; padding-bottom: 6px; }
+    p, li { color: #c8cfd9; font-size: 15px; }
+    code { background: #14171c; padding: 2px 6px; border-radius: 5px; color: #e6a15c; }
+    .meta { color: #9ca4b2; font-size: 13px; margin-bottom: 20px; }
+    a { color: #e6a15c; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Garretvault Privacy Policy</h1>
+    <div class="meta">Effective Date: December 23, 2026 &nbsp;•&nbsp; Developer: Gordon Software &nbsp;•&nbsp; Package: <code>com.gordongaming.garretvault</code></div>
+
+    <p><strong>Plain-English Summary:</strong> Garretvault is an offline-first home contents, receipt, and warranty vault. Your inventory, photos, serial numbers, receipts, and policy details stay 100% on your device. We do not collect, transmit, sell, or share your personal data.</p>
+
+    <h2>1. Data We Collect</h2>
+    <p><strong>None.</strong> Garretvault requires no account, no login, and no cloud sync. Gordon Software does not operate any backend server that receives your inventory data or photos.</p>
+
+    <h2>2. On-Device Storage &amp; Photo Privacy</h2>
+    <ul>
+      <li>All rooms, items, serial numbers, receipts, warranties, maintenance reminders, and photos are stored exclusively in local app storage on your Android device.</li>
+      <li>Every photo captured or imported into Garretvault is re-encoded locally on-device to strip EXIF metadata (including GPS coordinates and camera device identifiers) before it is saved or exported.</li>
+      <li>Android cloud auto-backup is disabled (<code>android:allowBackup="false"</code>) so your vault is never silently uploaded to third-party cloud backups without your action.</li>
+      <li>Encrypted backups (<code>.garretvault</code> files) are encrypted locally on your phone using PBKDF2-SHA256 and AES-256-GCM with a passphrase only you know.</li>
+    </ul>
+
+    <h2>3. Exports &amp; Sharing</h2>
+    <p>When you choose to export a CSV, JSON, Insurance Claim PDF Dossier, Adjuster ZIP Pack, or encrypted backup, the file is generated locally on your device and handed to Android's standard share sheet only when you explicitly request it.</p>
+
+    <h2>4. In-App Purchases (Google Play Billing)</h2>
+    <p>Garretvault offers an optional one-time Lifetime Pro unlock (<code>garretvault_pro_lifetime</code>) processed solely by Google Play Billing. Gordon Software never sees or stores your payment card details. Google's handling of purchase transactions is governed by the <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+
+    <h2>5. Third-Party SDKs, Ads &amp; Analytics</h2>
+    <p>Garretvault contains <strong>zero ad SDKs</strong>, <strong>zero analytics SDKs</strong>, and <strong>zero crash-tracking telemetry</strong>.</p>
+
+    <h2>6. Permissions</h2>
+    <ul>
+      <li><strong>Camera / Photos:</strong> Used only when you explicitly capture or attach an item, receipt, serial tag, or warranty photo.</li>
+      <li><strong>Biometrics:</strong> Used locally via Android BiometricPrompt only if you enable PIN &amp; Biometric Lock in Settings.</li>
+      <li><strong>Notifications / Vibration:</strong> Used locally for optional warranty and maintenance reminders and subtle haptic feedback.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Garretvault is a general household utility app not directed at children under 13, and collects no personal data from any user.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions about this Privacy Policy? Contact Gordon Software at <a href="mailto:vmhe7rpx@mail.grokbot.com">vmhe7rpx@mail.grokbot.com</a>.</p>
+  </main>
+</body>
+</html>
